@@ -1,0 +1,113 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin: 20px 0;
+    }
+    footer {
+      background: #0d6efd;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 20px;
+    }
+    button {
+      background: #0d6efd;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0b5ed7;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hi, I'm Edwin 👋</h1>
+    <p>Web Developer | Student | Tech Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="card">
+    <h2>About Me</h2>
+    <p>Hello! I’m Edwin, passionate about web development and learning modern technologies. I enjoy building projects and solving problems through code.</p>
+  </section>
+
+  <section id="projects" class="card">
+    <h2>Projects</h2>
+    <ul id="projectList"></ul>
+    <button onclick="addProject()">Add Random Project</button>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:edwin@example.com">edwin@example.com</a></p>
+    <p>Phone: +63 966 996 5256</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Edwin’s Portfolio | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script>
+    // Example projects
+    const projects = [
+      "School Athlete Monitoring System",
+      "M-Space Blaster Game",
+      "Sit-in Monitoring System",
+      "SaaS Starter App"
+    ];
+
+    function addProject() {
+      const list = document.getElementById("projectList");
+      const random = projects[Math.floor(Math.random() * projects.length)];
+      const li = document.createElement("li");
+      li.textContent = random;
+      list.appendChild(li);
+    }
+  </script>
+
+</body>
+</html>
